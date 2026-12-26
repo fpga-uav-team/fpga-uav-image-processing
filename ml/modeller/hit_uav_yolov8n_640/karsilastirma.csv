@@ -1,0 +1,11 @@
+test,sinif,ilayda_mAP50,yeni_mAP50
+tum test,Person,0.8399,0.9221
+tum test,Car,0.9326,0.9726
+tum test,Bicycle,0.8412,0.9137
+tum test,OtherVehicle,0.3575,0.6545
+tum test,HEPSI,0.7428,0.8657
+temiz test,Person,0.7708,0.8840
+temiz test,Car,0.9392,0.9794
+temiz test,Bicycle,0.8466,0.9141
+temiz test,OtherVehicle,0.2932,0.7557
+temiz test,HEPSI,0.7125,0.8833
