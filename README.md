@@ -17,7 +17,7 @@ TÜBİTAK 2209-A Üniversite Öğrencileri Araştırma Projesi. Sivil bir İHA s
 | Sensör testi | Sharp IR ham sinyal kaydı, gürültü filtresi (medyan 3 + EMA 1/4), Arduino kayıt programı | Kalibrasyon bekliyor ([#9](https://github.com/fpga-uav-team/fpga-uav-image-processing/issues/9)) | [tests/sharp-ir-sensor](tests/sharp-ir-sensor/README.md) |
 | 6.1 İrtifa modeli | Sensör ve filtre gecikmesinin irtifa döngüsünün kararlılığına etkisi | Varsayımsal parametrelerle ([#8](https://github.com/fpga-uav-team/fpga-uav-image-processing/issues/8)) | [control/irtifa_modeli](control/irtifa_modeli/README.md) |
 | 3 Simülasyon ortamı | Gazebo / AirSim | Başlanmadı | `sim/` |
-| 4 Görüntü işleme ve ML | Veri seti, hafif model | Başlanmadı | `ml/` |
+| 4 Görüntü işleme ve ML | HIT-UAV termal veri setiyle YOLOv8n temel sonucu: test mAP50 0,74 (4 sınıf) | 4.2 başladı, 4.1 / 4.3 başlanmadı | [ml/modeller/hit_uav_yolov8n](ml/modeller/hit_uav_yolov8n/README.md) |
 
 ## Öne çıkan sonuçlar
 
@@ -80,7 +80,8 @@ tests/
   hil/                 UART ile donanım-döngüde test (WBS 5.5)
   sharp-ir-sensor/     Sensör kayıtları, filtre tasarımı, kalibrasyon
 sim/                   İHA ve kamera simülasyonu (henüz boş)
-ml/                    Veri seti açıklamaları ve model betikleri (henüz boş)
+ml/
+  modeller/hit_uav_yolov8n/  HIT-UAV ile YOLOv8n temel sonucu (WBS 4.2)
 ```
 
 ## Hızlı başlangıç
